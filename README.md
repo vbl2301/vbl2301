@@ -16,9 +16,9 @@ A production-ready ingestion framework combining **Lakeflow Connect** and **Cust
 * ✅ **FinOps** module for tracking ingestion costs per topic.
 
 ---
-<p align="left">
+<!-- <p align="left">
 <a href="https://github.com/vbl2301">
   <img height="180em" src="https://github-readme-stats.vercel.app/api?username=vbl2301&show_icons=true&theme=radical&include_all_commits=true&count_private=true"/>
   <img height="180em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=vbl2301&layout=compact&theme=radical"/>
 </a>
-</p>
+</p -->
