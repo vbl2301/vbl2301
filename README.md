@@ -22,3 +22,7 @@ A production-ready ingestion framework combining **Lakeflow Connect** and **Cust
   <img height="180em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=vbl2301&layout=compact&theme=radical"/>
 </a>
 </p -->
+![Certification Badge](https://api.accredible.com/v1/frontend/credential_website_embed_image/badge/175835982)
+<a href="https://verify.skilljar.com/c/m34b8i9phe32">
+  <img src="https://images.credly.com/size/340x340/images/08a5010a-0c0a-448c-981e-c116fedd380c/image.png" width="200" alt="FinOps Certified Practitioner Badge">
+</a>
